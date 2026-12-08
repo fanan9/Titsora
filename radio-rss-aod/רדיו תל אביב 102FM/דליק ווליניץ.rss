@@ -3,14 +3,24 @@
   <channel>
     <title>רדיו תל אביב 102FM | דליק ווליניץ</title>
     <description>Programs from רדיו תל אביב 102FM, show: דליק ווליניץ</description>
-    <link>https://podcast.go77.link/102fm/DALIK/4343-D793D79CD7-6b164466.mp3</link>
+    <link>https://podcast.go77.link/102fm/DALIK/4343-D793D79CD7-6b1797c7.mp3</link>
     <language>he</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:59:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:59:34 +0000</lastBuildDate>
     <image>
-      <url>https://fm102-recordings.s3.amazonaws.com/images/1796621416955__________.jpg</url>
+      <url>https://fm102-recordings.s3.amazonaws.com/images/1796708300519__________.jpg</url>
       <title>רדיו תל אביב 102FM | דליק ווליניץ</title>
-      <link>https://podcast.go77.link/102fm/DALIK/4343-D793D79CD7-6b164466.mp3</link>
+      <link>https://podcast.go77.link/102fm/DALIK/4343-D793D79CD7-6b1797c7.mp3</link>
     </image>
+    <item>
+      <title>דליק ווליניץ ~ 08-12-2026 | 07:35</title>
+      <link>https://podcast.go77.link/102fm/DALIK/4343-D793D79CD7-6b1797c7.mp3</link>
+      <enclosure url="https://podcast.go77.link/102fm/DALIK/4343-D793D79CD7-6b1797c7.mp3" length="0" type="audio/mpeg" />
+      <description>דליק ווליניץ ~ 08-12-2026 | 07:35</description>
+      <programDate>08/12/2026</programDate>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://fm102-recordings.s3.amazonaws.com/images/1796708300519__________.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">453|19|08/12/2026|https://podcast.go77.link/102fm/DALIK/4343-D793D79CD7-6b1797c7.mp3</guid>
+    </item>
     <item>
       <title>דליק ווליניץ ~ 07-12-2026 | 07:29</title>
       <link>https://podcast.go77.link/102fm/DALIK/4343-D793D79CD7-6b164466.mp3</link>
