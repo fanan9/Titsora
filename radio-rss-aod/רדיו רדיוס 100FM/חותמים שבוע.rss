@@ -3,14 +3,64 @@
   <channel>
     <title>רדיו רדיוס 100FM | חותמים שבוע</title>
     <description>Programs from רדיו רדיוס 100FM, show: חותמים שבוע</description>
-    <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ANAT-HM.mp3</link>
+    <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/SHLOMO.mp3</link>
     <language>he</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:59:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:59:04 +0000</lastBuildDate>
     <image>
-      <url>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/11/ענת-הוכברג-מרום-אוגוסט-2026.jpg</url>
+      <url>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/שלמה-אלוני.jpg</url>
       <title>רדיו רדיוס 100FM | חותמים שבוע</title>
-      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ANAT-HM.mp3</link>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/SHLOMO.mp3</link>
     </image>
+    <item>
+      <title>ראיון עם שלמה אלוני</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/SHLOMO.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/SHLOMO.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם שלמה אלוני</description>
+      <programDate>11/12/2026</programDate>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/שלמה-אלוני.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|11/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/SHLOMO.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם אבי שניר</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/AVI.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/AVI.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם אבי שניר</description>
+      <programDate>11/12/2026</programDate>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/אבי-שניר.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|11/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/AVI.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם יוסי ולאס</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/YOSI.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/YOSI.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם יוסי ולאס</description>
+      <programDate>11/12/2026</programDate>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/יוסי-ולאס-גרפיקה.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|11/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/YOSI.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם ליהיא לפיד נשיאת עמותת שקל ועופר דהרי מנכל עמותת שקל</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/LIHI-OFER.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/LIHI-OFER.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם ליהיא לפיד נשיאת עמותת שקל ועופר דהרי מנכל עמותת שקל</description>
+      <programDate>11/12/2026</programDate>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ליהיא-לפיד-ועופר-דהרי.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|11/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/LIHI-OFER.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם דקלה מור</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DIKLA.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DIKLA.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם דקלה מור</description>
+      <programDate>11/12/2026</programDate>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/דקלה-מור.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|11/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DIKLA.mp3</guid>
+    </item>
     <item>
       <title>ראיון עם דר ענת הוכברגמרום</title>
       <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ANAT-HM.mp3</link>
@@ -40,6 +90,26 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/שמר-גאון.jpg" length="0" type="image/jpg" />
       <guid isPermaLink="false">425|16|04/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/SHEMER.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם מיקה בשן</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/MIKA.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/MIKA.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם מיקה בשן</description>
+      <programDate>04/12/2026</programDate>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/מיקה-בשן.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|04/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/MIKA.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם דר ענת פלג</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ANAT-P.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ANAT-P.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם דר ענת פלג</description>
+      <programDate>04/12/2026</programDate>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ענת-פלג-גרפיקה.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|04/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ANAT-P.mp3</guid>
     </item>
     <item>
       <title>ראיון עם ליאור שטרסברג</title>
