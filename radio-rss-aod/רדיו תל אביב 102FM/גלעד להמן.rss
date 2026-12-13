@@ -3,14 +3,24 @@
   <channel>
     <title>רדיו תל אביב 102FM | גלעד להמן</title>
     <description>Programs from רדיו תל אביב 102FM, show: גלעד להמן</description>
-    <link>https://podcast.go77.link/102fm/GILADLEMAN/4343-67696C6164-6b1b067a.mp3</link>
+    <link>https://podcast.go77.link/102fm/GILADLEMAN/4343-67696C-6b1ebac3.mp3</link>
     <language>he</language>
-    <lastBuildDate>Sun, 13 Dec 2026 11:59:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:59:33 +0000</lastBuildDate>
     <image>
-      <url>https://fm102-recordings.s3.amazonaws.com/images/1796933246864_______________.jpg</url>
+      <url>https://fm102-recordings.s3.amazonaws.com/images/1797176005847_______________.jpg</url>
       <title>רדיו תל אביב 102FM | גלעד להמן</title>
-      <link>https://podcast.go77.link/102fm/GILADLEMAN/4343-67696C6164-6b1b067a.mp3</link>
+      <link>https://podcast.go77.link/102fm/GILADLEMAN/4343-67696C-6b1ebac3.mp3</link>
     </image>
+    <item>
+      <title>גלעד להמן ~ 13-12-2026 | 17:32</title>
+      <link>https://podcast.go77.link/102fm/GILADLEMAN/4343-67696C-6b1ebac3.mp3</link>
+      <enclosure url="https://podcast.go77.link/102fm/GILADLEMAN/4343-67696C-6b1ebac3.mp3" length="0" type="audio/mpeg" />
+      <description>גלעד להמן ~ 13-12-2026 | 17:32</description>
+      <programDate>13/12/2026</programDate>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://fm102-recordings.s3.amazonaws.com/images/1797176005847_______________.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">452|19|13/12/2026|https://podcast.go77.link/102fm/GILADLEMAN/4343-67696C-6b1ebac3.mp3</guid>
+    </item>
     <item>
       <title>גלעד להמן ~ 10-12-2026 | 21:53</title>
       <link>https://podcast.go77.link/102fm/GILADLEMAN/4343-67696C6164-6b1b067a.mp3</link>
