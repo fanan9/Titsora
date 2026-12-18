@@ -3,14 +3,64 @@
   <channel>
     <title>רדיו רדיוס 100FM | חותמים שבוע</title>
     <description>Programs from רדיו רדיוס 100FM, show: חותמים שבוע</description>
-    <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/SHLOMO.mp3</link>
+    <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DROR.mp3</link>
     <language>he</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:59:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:59:41 +0000</lastBuildDate>
     <image>
-      <url>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/שלמה-אלוני.jpg</url>
+      <url>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/דרור-בהט.jpg</url>
       <title>רדיו רדיוס 100FM | חותמים שבוע</title>
-      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/SHLOMO.mp3</link>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DROR.mp3</link>
     </image>
+    <item>
+      <title>ראיון עם דרור בהט</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DROR.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DROR.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם דרור בהט</description>
+      <programDate>18/12/2026</programDate>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/דרור-בהט.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|18/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DROR.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם תאל (במיל) גיא חזות</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/GUY.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/GUY.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם תאל (במיל) גיא חזות</description>
+      <programDate>18/12/2026</programDate>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/גיא-חזות.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|18/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/GUY.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם עוד יונתן יעקובוביץ</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/YONATAN.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/YONATAN.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם עוד יונתן יעקובוביץ</description>
+      <programDate>18/12/2026</programDate>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/יונתן-יעקובוביץ.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|18/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/YONATAN.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם עידו יעקב</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/IDO.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/IDO.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם עידו יעקב</description>
+      <programDate>18/12/2026</programDate>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/עידו-יעקב.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|18/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/IDO.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם אדריכל אורי הלוי</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ORI.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ORI.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם אדריכל אורי הלוי</description>
+      <programDate>18/12/2026</programDate>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/אורי-הלוי.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|18/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ORI.mp3</guid>
+    </item>
     <item>
       <title>ראיון עם שלמה אלוני</title>
       <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/SHLOMO.mp3</link>
@@ -60,6 +110,26 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/דקלה-מור.jpg" length="0" type="image/jpg" />
       <guid isPermaLink="false">425|16|11/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DIKLA.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם דר כרמית ולנסי</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/KARMIT.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/KARMIT.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם דר כרמית ולנסי</description>
+      <programDate>11/12/2026</programDate>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/כרמית-ולנסי.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|11/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/KARMIT.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם רוני וייס</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/RONNY.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/RONNY.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם רוני וייס</description>
+      <programDate>11/12/2026</programDate>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/11/רוני-וייס.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|11/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/RONNY.mp3</guid>
     </item>
     <item>
       <title>ראיון עם דר ענת הוכברגמרום</title>
