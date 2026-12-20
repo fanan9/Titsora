@@ -3,14 +3,24 @@
   <channel>
     <title>רדיו תל אביב 102FM | אלמוג הירש</title>
     <description>Programs from רדיו תל אביב 102FM, show: אלמוג הירש</description>
-    <link>https://podcast.go77.link/102fm/ALMOGHIRSH/4343-D790D79CD7-6b23c34e.mp3</link>
+    <link>https://podcast.go77.link/102fm/ALMOGHIRSH/4343-616C6D-6b2800eb.mp3</link>
     <language>he</language>
-    <lastBuildDate>Sun, 20 Dec 2026 17:00:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:00:18 +0000</lastBuildDate>
     <image>
-      <url>https://fm102-recordings.s3.amazonaws.com/images/1797505874485_1797181944825________________.jpg</url>
+      <url>https://fm102-recordings.s3.amazonaws.com/images/1797783790280________________.jpg</url>
       <title>רדיו תל אביב 102FM | אלמוג הירש</title>
-      <link>https://podcast.go77.link/102fm/ALMOGHIRSH/4343-D790D79CD7-6b23c34e.mp3</link>
+      <link>https://podcast.go77.link/102fm/ALMOGHIRSH/4343-616C6D-6b2800eb.mp3</link>
     </image>
+    <item>
+      <title>אלמוג הירש ~ 20-12-2026 | 18:22</title>
+      <link>https://podcast.go77.link/102fm/ALMOGHIRSH/4343-616C6D-6b2800eb.mp3</link>
+      <enclosure url="https://podcast.go77.link/102fm/ALMOGHIRSH/4343-616C6D-6b2800eb.mp3" length="0" type="audio/mpeg" />
+      <description>אלמוג הירש ~ 20-12-2026 | 18:22</description>
+      <programDate>20/12/2026</programDate>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://fm102-recordings.s3.amazonaws.com/images/1797783790280________________.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">476|19|20/12/2026|https://podcast.go77.link/102fm/ALMOGHIRSH/4343-616C6D-6b2800eb.mp3</guid>
+    </item>
     <item>
       <title>אלמוג הירש ~ 17-12-2026 | 13:10</title>
       <link>https://podcast.go77.link/102fm/ALMOGHIRSH/4343-D790D79CD7-6b23c34e.mp3</link>
