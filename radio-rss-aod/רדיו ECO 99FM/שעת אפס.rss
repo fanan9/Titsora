@@ -3,14 +3,44 @@
   <channel>
     <title>רדיו ECO 99FM | שעת אפס</title>
     <description>Programs from רדיו ECO 99FM, show: שעת אפס</description>
-    <link>https://a99.livecdn.biz/99fm/mediafiles/zero_061026.mp3</link>
+    <link>https://a99.livecdn.biz/99fm/mediafiles/zero_241126.mp3</link>
     <language>he</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:00:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:02:20 +0000</lastBuildDate>
     <image>
       <url>https://eco99fm.maariv.co.il/download/Sets/pictures/zero_2_copy_1.jpg</url>
       <title>רדיו ECO 99FM | שעת אפס</title>
-      <link>https://a99.livecdn.biz/99fm/mediafiles/zero_061026.mp3</link>
+      <link>https://a99.livecdn.biz/99fm/mediafiles/zero_241126.mp3</link>
     </image>
+    <item>
+      <title>שעת אפס</title>
+      <link>https://a99.livecdn.biz/99fm/mediafiles/zero_241126.mp3</link>
+      <enclosure url="https://a99.livecdn.biz/99fm/mediafiles/zero_241126.mp3" length="0" type="audio/mpeg" />
+      <description>שעת אפס</description>
+      <programDate>24/11/2026</programDate>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://eco99fm.maariv.co.il/download/Sets/pictures/zero_2_copy_1.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">358|14|24/11/2026|https://a99.livecdn.biz/99fm/mediafiles/zero_241126.mp3</guid>
+    </item>
+    <item>
+      <title>שעת אפס</title>
+      <link>https://a99.livecdn.biz/99fm/mediafiles/zero_171126.mp3</link>
+      <enclosure url="https://a99.livecdn.biz/99fm/mediafiles/zero_171126.mp3" length="0" type="audio/mpeg" />
+      <description>שעת אפס</description>
+      <programDate>17/11/2026</programDate>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://eco99fm.maariv.co.il/download/Sets/pictures/zero_2_copy_1.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">358|14|17/11/2026|https://a99.livecdn.biz/99fm/mediafiles/zero_171126.mp3</guid>
+    </item>
+    <item>
+      <title>שעת אפס</title>
+      <link>https://a99.livecdn.biz/99fm/mediafiles/zero_131026.mp3</link>
+      <enclosure url="https://a99.livecdn.biz/99fm/mediafiles/zero_131026.mp3" length="0" type="audio/mpeg" />
+      <description>שעת אפס</description>
+      <programDate>13/10/2026</programDate>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://eco99fm.maariv.co.il/download/Sets/pictures/zero_2_copy_1.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">358|14|13/10/2026|https://a99.livecdn.biz/99fm/mediafiles/zero_131026.mp3</guid>
+    </item>
     <item>
       <title>שעת אפס</title>
       <link>https://a99.livecdn.biz/99fm/mediafiles/zero_061026.mp3</link>
@@ -20,6 +50,16 @@
       <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://eco99fm.maariv.co.il/download/Sets/pictures/zero_2_copy_1.jpg" length="0" type="image/jpg" />
       <guid isPermaLink="false">358|14|06/10/2026|https://a99.livecdn.biz/99fm/mediafiles/zero_061026.mp3</guid>
+    </item>
+    <item>
+      <title>שעת אפס</title>
+      <link>https://a99.livecdn.biz/99fm/mediafiles/zero_080926.mp3</link>
+      <enclosure url="https://a99.livecdn.biz/99fm/mediafiles/zero_080926.mp3" length="0" type="audio/mpeg" />
+      <description>שעת אפס</description>
+      <programDate>08/09/2026</programDate>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://eco99fm.maariv.co.il/download/Sets/pictures/zero_2_copy_1.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">358|14|08/09/2026|https://a99.livecdn.biz/99fm/mediafiles/zero_080926.mp3</guid>
     </item>
     <item>
       <title>שעת אפס</title>
