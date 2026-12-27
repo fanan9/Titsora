@@ -3,14 +3,64 @@
   <channel>
     <title>רדיו רדיוס 100FM | חותמים שבוע</title>
     <description>Programs from רדיו רדיוס 100FM, show: חותמים שבוע</description>
-    <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DROR.mp3</link>
+    <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/karma.mp3</link>
     <language>he</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:17:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:49:25 +0000</lastBuildDate>
     <image>
-      <url>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/דרור-בהט.jpg</url>
+      <url>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/כרמה-בן-יוחנן-גרפיקה.jpg</url>
       <title>רדיו רדיוס 100FM | חותמים שבוע</title>
-      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DROR.mp3</link>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/karma.mp3</link>
     </image>
+    <item>
+      <title>ראיון עם פרופ׳ כרמה בן יוחנן</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/karma.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/karma.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם פרופ׳ כרמה בן יוחנן</description>
+      <programDate>25/12/2026</programDate>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/כרמה-בן-יוחנן-גרפיקה.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|25/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/karma.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם דר מירב צהר רוזן</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/mirav.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/mirav.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם דר מירב צהר רוזן</description>
+      <programDate>25/12/2026</programDate>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/מירב-צהר-רוזן.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|25/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/mirav.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם דר גלי אינגבר</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/gali.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/gali.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם דר גלי אינגבר</description>
+      <programDate>25/12/2026</programDate>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/גלי-אינגבר-גרפיקה.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|25/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/gali.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם דר רותם ויצמן</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/rotem.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/rotem.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם דר רותם ויצמן</description>
+      <programDate>25/12/2026</programDate>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/רותם-ויצמן.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|25/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/rotem.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם אלי גורנשטיין שחקן וזמר וחנן בר סלע אמן קלרינט</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/eli-chanan.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/eli-chanan.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם אלי גורנשטיין שחקן וזמר וחנן בר סלע אמן קלרינט</description>
+      <programDate>25/12/2026</programDate>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/אלי-גורנשטיין-וחנן-בר-סלע.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|25/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/eli-chanan.mp3</guid>
+    </item>
     <item>
       <title>ראיון עם דרור בהט</title>
       <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/DROR.mp3</link>
@@ -60,6 +110,26 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/אורי-הלוי.jpg" length="0" type="image/jpg" />
       <guid isPermaLink="false">425|16|18/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ORI.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם הנרי ברטר</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/HENRY.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/HENRY.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם הנרי ברטר</description>
+      <programDate>18/12/2026</programDate>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/הנרי-ברטר-דצמבר-2026.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|18/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/HENRY.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם כוכי שבי</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/KOCHI.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/KOCHI.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם כוכי שבי</description>
+      <programDate>18/12/2026</programDate>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/כוכב-שבי-גרפיקה-1.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|18/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/KOCHI.mp3</guid>
     </item>
     <item>
       <title>ראיון עם שלמה אלוני</title>
