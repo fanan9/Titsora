@@ -3,14 +3,24 @@
   <channel>
     <title>רדיו ECO 99FM | מצעדים eco</title>
     <description>Programs from רדיו ECO 99FM, show: מצעדים eco</description>
-    <link>https://99sets.livecdn.biz/99sets/bands_special/chart_stevie_wonder_2026.mp3</link>
+    <link>https://99sets.livecdn.biz/99sets/bands_special/chart_oasis_2026.mp3</link>
     <language>he</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:17:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:49:24 +0000</lastBuildDate>
     <image>
-      <url>https://eco99fm.maariv.co.il/download/Sets/pictures/chart_stevie_wonder_2026_copy_3.jpg</url>
+      <url>https://eco99fm.maariv.co.il/download/Sets/pictures/oasis35_copy_1.jpeg</url>
       <title>רדיו ECO 99FM | מצעדים eco</title>
-      <link>https://99sets.livecdn.biz/99sets/bands_special/chart_stevie_wonder_2026.mp3</link>
+      <link>https://99sets.livecdn.biz/99sets/bands_special/chart_oasis_2026.mp3</link>
     </image>
+    <item>
+      <title>מצעדים eco</title>
+      <link>https://99sets.livecdn.biz/99sets/bands_special/chart_oasis_2026.mp3</link>
+      <enclosure url="https://99sets.livecdn.biz/99sets/bands_special/chart_oasis_2026.mp3" length="0" type="audio/mpeg" />
+      <description>מצעדים eco</description>
+      <programDate>25/12/2026</programDate>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://eco99fm.maariv.co.il/download/Sets/pictures/oasis35_copy_1.jpeg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">362|14|25/12/2026|https://99sets.livecdn.biz/99sets/bands_special/chart_oasis_2026.mp3</guid>
+    </item>
     <item>
       <title>מצעדים eco</title>
       <link>https://99sets.livecdn.biz/99sets/bands_special/chart_stevie_wonder_2026.mp3</link>
