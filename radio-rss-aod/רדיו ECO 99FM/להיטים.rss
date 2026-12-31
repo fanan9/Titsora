@@ -5,7 +5,7 @@
     <description>Programs from רדיו ECO 99FM, show: להיטים</description>
     <link>https://99sets.livecdn.biz/99sets/eco_mtv/eco_mtv_426.mp3</link>
     <language>he</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:49:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:49:17 +0000</lastBuildDate>
     <image>
       <url>https://eco99fm.maariv.co.il/download/Sets/pictures/artem-maltsev-3n7DdlkMfEg-unsplash_copy_1.jpg</url>
       <title>רדיו ECO 99FM | להיטים</title>
@@ -20,6 +20,16 @@
       <pubDate>Fri, 08 Jan 2027 00:00:00 +0000</pubDate>
       <enclosure url="https://eco99fm.maariv.co.il/download/Sets/pictures/artem-maltsev-3n7DdlkMfEg-unsplash_copy_1.jpg" length="0" type="image/jpg" />
       <guid isPermaLink="false">345|14|08/01/2027|https://99sets.livecdn.biz/99sets/eco_mtv/eco_mtv_426.mp3</guid>
+    </item>
+    <item>
+      <title>להיטים</title>
+      <link>https://99sets.livecdn.biz/99sets/best_99/eco_top_hits_191.mp3</link>
+      <enclosure url="https://99sets.livecdn.biz/99sets/best_99/eco_top_hits_191.mp3" length="0" type="audio/mpeg" />
+      <description>להיטים</description>
+      <programDate>01/01/2027</programDate>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://eco99fm.maariv.co.il/download/Sets/pictures/eco_top_hits_191d.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">345|14|01/01/2027|https://99sets.livecdn.biz/99sets/best_99/eco_top_hits_191.mp3</guid>
     </item>
     <item>
       <title>להיטים</title>
