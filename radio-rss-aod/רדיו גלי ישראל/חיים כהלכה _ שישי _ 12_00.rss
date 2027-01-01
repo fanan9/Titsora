@@ -3,14 +3,24 @@
   <channel>
     <title>רדיו גלי ישראל | חיים כהלכה | שישי _ 12:00</title>
     <description>Programs from רדיו גלי ישראל, show: חיים כהלכה | שישי _ 12:00</description>
-    <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/haimkal05122025.mp3</link>
+    <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/fullhalacha01012027.mp3</link>
     <language>he</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:49:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:49:01 +0000</lastBuildDate>
     <image>
-      <url>https://gly.co.il/Upload/Media/Images/b37f2b20-77ee-433f-8b05-47a70fdeb9a3.jpg</url>
+      <url>https://gly.co.il/Upload/Media/Images/65707f38-47ec-4a24-8002-5d0afb922a44.png</url>
       <title>רדיו גלי ישראל | חיים כהלכה | שישי _ 12:00</title>
-      <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/haimkal05122025.mp3</link>
+      <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/fullhalacha01012027.mp3</link>
     </image>
+    <item>
+      <title>חיים כהלכה | שישי _ 12:00 ~ 01.01.2027</title>
+      <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/fullhalacha01012027.mp3</link>
+      <enclosure url="https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/fullhalacha01012027.mp3" length="0" type="audio/mpeg" />
+      <description>חיים כהלכה | שישי _ 12:00 ~ 01.01.2027</description>
+      <programDate>01/01/2027</programDate>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://gly.co.il/Upload/Media/Images/65707f38-47ec-4a24-8002-5d0afb922a44.png" length="0" type="image/jpg" />
+      <guid isPermaLink="false">417|15|01/01/2027|https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/fullhalacha01012027.mp3</guid>
+    </item>
     <item>
       <title>חיים כהלכה | שישי _ 12:00 ~ 05.12.2025</title>
       <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/haimkal05122025.mp3</link>
