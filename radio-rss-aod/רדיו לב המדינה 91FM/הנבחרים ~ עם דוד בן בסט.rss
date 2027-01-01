@@ -3,14 +3,24 @@
   <channel>
     <title>רדיו לב המדינה 91FM | הנבחרים ~ עם דוד בן בסט</title>
     <description>Programs from רדיו לב המדינה 91FM, show: הנבחרים ~ עם דוד בן בסט</description>
-    <link>https://www.oles.tv/videos/91fm/__archive/20261225100000.mp3</link>
+    <link>https://www.oles.tv/videos/91fm/__archive/20270101100000.mp3</link>
     <language>he</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:48:45 +0000</lastBuildDate>
     <image>
       <url>https://www.oles.tv/stations/91fm/__programmes/59fcc349feb604c24a718e5e.jpg</url>
       <title>רדיו לב המדינה 91FM | הנבחרים ~ עם דוד בן בסט</title>
-      <link>https://www.oles.tv/videos/91fm/__archive/20261225100000.mp3</link>
+      <link>https://www.oles.tv/videos/91fm/__archive/20270101100000.mp3</link>
     </image>
+    <item>
+      <title>הנבחרים ~ עם דוד בן בסט ~ שעה 1</title>
+      <link>https://www.oles.tv/videos/91fm/__archive/20270101100000.mp3</link>
+      <enclosure url="https://www.oles.tv/videos/91fm/__archive/20270101100000.mp3" length="0" type="audio/mpeg" />
+      <description>הנבחרים ~ עם דוד בן בסט ~ שעה 1</description>
+      <programDate>01/01/2027</programDate>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.oles.tv/stations/91fm/__programmes/59fcc349feb604c24a718e5e.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">325|13|01/01/2027|https://www.oles.tv/videos/91fm/__archive/20270101100000.mp3</guid>
+    </item>
     <item>
       <title>הנבחרים ~ עם דוד בן בסט ~ שעה 1</title>
       <link>https://www.oles.tv/videos/91fm/__archive/20261225100000.mp3</link>
