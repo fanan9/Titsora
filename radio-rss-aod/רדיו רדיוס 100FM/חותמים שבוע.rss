@@ -3,14 +3,54 @@
   <channel>
     <title>רדיו רדיוס 100FM | חותמים שבוע</title>
     <description>Programs from רדיו רדיוס 100FM, show: חותמים שבוע</description>
-    <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/karma.mp3</link>
+    <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/kobi.mp3</link>
     <language>he</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:49:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:49:01 +0000</lastBuildDate>
     <image>
-      <url>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/כרמה-בן-יוחנן-גרפיקה.jpg</url>
+      <url>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/קובי-ברדה-אוגוסט-2026.jpg</url>
       <title>רדיו רדיוס 100FM | חותמים שבוע</title>
-      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/karma.mp3</link>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/kobi.mp3</link>
     </image>
+    <item>
+      <title>ראיון עם דר קובי ברדה</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/kobi.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/kobi.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם דר קובי ברדה</description>
+      <programDate>01/01/2027</programDate>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/קובי-ברדה-אוגוסט-2026.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|01/01/2027|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/kobi.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם דר ורד חרמוש</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/vered.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/vered.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם דר ורד חרמוש</description>
+      <programDate>01/01/2027</programDate>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/ורד-חרמוש.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|01/01/2027|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/vered.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם כפיר שי שטרית</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/kfir.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/kfir.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם כפיר שי שטרית</description>
+      <programDate>01/01/2027</programDate>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/כפיר-שי-שיטרית.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|01/01/2027|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/kfir.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם הדר קס</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/hadar.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/hadar.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם הדר קס</description>
+      <programDate>01/01/2027</programDate>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/הדר-קס-דצמבר-2026.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|01/01/2027|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2027/01/hadar.mp3</guid>
+    </item>
     <item>
       <title>ראיון עם פרופ׳ כרמה בן יוחנן</title>
       <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/karma.mp3</link>
@@ -60,6 +100,26 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/אלי-גורנשטיין-וחנן-בר-סלע.jpg" length="0" type="image/jpg" />
       <guid isPermaLink="false">425|16|25/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/eli-chanan.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם אילון אדם</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/eilon.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/eilon.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם אילון אדם</description>
+      <programDate>25/12/2026</programDate>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/אילון-אדם.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|25/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/eilon.mp3</guid>
+    </item>
+    <item>
+      <title>ראיון עם עמית אוסטרייכר</title>
+      <link>https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/amit.mp3</link>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/amit.mp3" length="0" type="audio/mpeg" />
+      <description>ראיון עם עמית אוסטרייכר</description>
+      <programDate>25/12/2026</programDate>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/עמית-אוסטרייכר-גרפיקה.jpg" length="0" type="image/jpg" />
+      <guid isPermaLink="false">425|16|25/12/2026|https://d20x387xvo6jlt.cloudfront.net/wp-content/uploads/2026/12/amit.mp3</guid>
     </item>
     <item>
       <title>ראיון עם דרור בהט</title>
