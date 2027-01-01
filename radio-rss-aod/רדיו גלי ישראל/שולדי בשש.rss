@@ -3,14 +3,24 @@
   <channel>
     <title>רדיו גלי ישראל | שולדי בשש</title>
     <description>Programs from רדיו גלי ישראל, show: שולדי בשש</description>
-    <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/shol25122026.mp3</link>
+    <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/fullshuldi01012027.mp3</link>
     <language>he</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:48:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:48:49 +0000</lastBuildDate>
     <image>
       <url>https://gly.co.il/Upload/Media/Images/debb7a3a-8c29-4916-875d-206edffd226e.png</url>
       <title>רדיו גלי ישראל | שולדי בשש</title>
-      <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/shol25122026.mp3</link>
+      <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/fullshuldi01012027.mp3</link>
     </image>
+    <item>
+      <title>שולדי בשש ~ 01.01.2027</title>
+      <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/fullshuldi01012027.mp3</link>
+      <enclosure url="https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/fullshuldi01012027.mp3" length="0" type="audio/mpeg" />
+      <description>שולדי בשש ~ 01.01.2027</description>
+      <programDate>01/01/2027</programDate>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://gly.co.il/Upload/Media/Images/debb7a3a-8c29-4916-875d-206edffd226e.png" length="0" type="image/jpg" />
+      <guid isPermaLink="false">479|15|01/01/2027|https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/fullshuldi01012027.mp3</guid>
+    </item>
     <item>
       <title>שולדי בשש ~ 25.12.2026</title>
       <link>https://galei-israel-od.streamgates.net/Galei_Israel_OD/Audio/shol25122026.mp3</link>
